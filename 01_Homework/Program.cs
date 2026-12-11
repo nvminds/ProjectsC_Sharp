@@ -14,7 +14,7 @@
             {
                 if (a >= min) { Console.WriteLine(a); }
                 temp = a;
-                a = b;
+                a = b; 
                 b = temp + b;
             }
         }

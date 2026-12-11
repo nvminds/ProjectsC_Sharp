@@ -37,7 +37,7 @@ namespace _01_Intro
             Console.WriteLine((5.7777777777777777).GetType());//double
             Console.WriteLine((5.787m).GetType());//decimal
             Console.WriteLine((1111111111111UL).GetType());//unsignet long;
-        }
+        } 
         static void FormatString()
         {
             Console.OutputEncoding = Encoding.Unicode;

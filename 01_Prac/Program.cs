@@ -14,7 +14,7 @@ namespace _01_Prac
             int max = 0, min = 0, summ = 0, multy=1;
 
             Console.WriteLine("Enter 5 numbers : ");
-            n1 = Convert.ToInt32(Console.ReadLine());
+            n1 = Convert.ToInt32(Console.ReadLine()); 
             n2 = Convert.ToInt32(Console.ReadLine());
             n3 = Convert.ToInt32(Console.ReadLine());
             n4 = Convert.ToInt32(Console.ReadLine());
