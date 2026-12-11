@@ -38,20 +38,40 @@ namespace _01_Intro
             Console.WriteLine((5.787m).GetType());//decimal
             Console.WriteLine((1111111111111UL).GetType());//unsignet long;
         }
+        static void FormatString()
+        {
+            Console.OutputEncoding = Encoding.Unicode;
+            Console.WriteLine("Hello, World!\nHello, World!\nHello, World!Hello, World!");
+            Console.WriteLine("Hello, World!" + "Hello, World!" + "Hello, World!" + "Hello, World!");
+            Console.WriteLine(@"Hello, World! 
+                                   Hello, World!
+                                       Hello, World!
+                                            Hello, World!");
+            Console.WriteLine(@"D:\\Study\Project1\start.exe");//@ ignore \n \t 
+            string name = "John";
+            int day = 5;
+            bool isValid = true;
+            Console.WriteLine(name + " " + day + 5 + " " + isValid);
+            Console.WriteLine(@$"Hello, {name}!\nToday is day {day+5}. Is it valid? {isValid}");
+        }
         static void Main(string[] args)
         {
+            FormatString();
+
+
+
             //Literals();
-            ConsoleMethods();
+            //ConsoleMethods();
 
-            ConsoleKeyInfo key = Console.ReadKey();
-            if (key.Key == ConsoleKey.F12)
-                Console.WriteLine("F12 was entered");
+            //ConsoleKeyInfo key = Console.ReadKey();
+            //if (key.Key == ConsoleKey.F12)
+            //    Console.WriteLine("F12 was entered");
 
-            Console.WriteLine("KHFjkdshsj");
-            Console.WriteLine("KHFjkdshsj");
-            Console.ResetColor();
-            Console.WriteLine("KHFjkdshsj");
-            Console.WriteLine("KHFjkdshsj");
+            //Console.WriteLine("KHFjkdshsj");
+            //Console.WriteLine("KHFjkdshsj");
+            //Console.ResetColor();
+            //Console.WriteLine("KHFjkdshsj");
+            //Console.WriteLine("KHFjkdshsj");
 
             /*
             Console.WriteLine("Hello, World!");

@@ -2,4 +2,6 @@
   <Project Path="01_Homework/01_Homework.csproj" Id="c8b6c58e-2f2b-43c0-b8dd-87adc61b5f85" />
   <Project Path="01_Intro/01_Intro.csproj" />
   <Project Path="01_Prac/01_Prac.csproj" />
+  <Project Path="02_Arrays/02_Arrays.csproj" Id="bb310430-ea27-4731-b0e3-a74f979ead77" />
+  <Project Path="02_Prac/02_Prac.csproj" Id="66301a53-4bbb-4e0e-9bc7-9bebbcc9f46f" />
 </Solution>
