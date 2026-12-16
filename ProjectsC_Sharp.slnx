@@ -7,4 +7,6 @@
   <Project Path="03_01_String/03_01_String.csproj" Id="c99081dc-96f6-454a-a90a-e46bef26825e" />
   <Project Path="03_02_StringBuilder/03_02_StringBuilder.csproj" Id="31dcdaa7-6f85-4e6a-869d-1de4952ebb1f" />
   <Project Path="03_Prac/03_Prac.csproj" Id="c1d936ac-0afc-42bd-88b2-786c7ea473fa" />
+  <Project Path="04_IntroToOOP/04_IntroToOOP.csproj" Id="bef11f8d-23c3-4783-8027-5dd106bc0849" />
+  <Project Path="04_Prac/04_Prac.csproj" Id="057eed32-b9b2-4c4d-8916-420ca73f3a97" />
 </Solution>
